@@ -1,0 +1,4 @@
+This is a placeholder for models/policy_v1.zip.
+Train the model by running: python train.py
+The resulting best_model.zip will be saved here.
+Tag this version as: git tag exp-ppo-1

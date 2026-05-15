@@ -1,0 +1,4 @@
+This is a placeholder for models/policy_v2_tuned.zip.
+Train the tuned model by running: python train.py --tune
+The resulting best_model.zip will be saved here — rename it to policy_v2_tuned.zip.
+Tag this version as: git tag exp-ppo-tuned

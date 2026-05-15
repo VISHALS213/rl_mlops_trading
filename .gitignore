@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artefacts (large binaries - tracked by git-lfs or excluded)
+# Uncomment below if you want to exclude model zips from git:
+# models/*.zip
+# models/*.pkl
+
+# MLflow tracking data
+mlruns/
+
+# Logs - keep CSVs and JSONs but exclude raw trade logs
+logs/trades_cycle_*.csv
+logs/performance.jsonl
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
